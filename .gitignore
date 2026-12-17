@@ -1,0 +1,27 @@
+# Simulation databases
+*.vcd
+*.fsdb
+*.log
+*.jou
+*.pb
+work/
+modelsim/
+vcs/
+verdi/
+cov/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Editors and OS files
+.vscode/
+.idea/
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
+
+# Local credentials
+token
