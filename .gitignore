@@ -4,11 +4,21 @@
 *.log
 *.jou
 *.pb
-work/
-modelsim/
-vcs/
-verdi/
-cov/
+*.wlf
+*.mpf
+*.cr.mti
+*.ini
+/work/
+/modelsim/
+/vcs/
+/verdi/
+/cov/
+
+# Keep the simulation scripts and transcripts, but ignore generated
+# Questa/ModelSim files under sim/.
+/sim/*
+!/sim/run.do
+!/sim/transcript
 
 # Python
 __pycache__/
