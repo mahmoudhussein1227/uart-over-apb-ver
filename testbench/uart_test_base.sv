@@ -11,6 +11,16 @@
         virtual function void build_phase(uvm_phase phase);
             env = uart_env::type_id::create("uart_env" , this);
         endfunction
+
+        virtual task run_phase(uvm_phase phase);
+            apb_simple_sequence seq;
+
+            super.run_phase(phase);
+            phase.raise_objection(this);
+            seq = apb_simple_sequence::type_id::create("apb_simple_sequence");
+            seq.start(env.apb_agent.sequencer);
+            phase.drop_objection(this);
+        endtask
     endclass
 
 `endif

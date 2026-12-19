@@ -5,10 +5,37 @@
     `include "apb_if.sv"
     package uart_agent_pkg;
         import uvm_pkg::*;
-        // agent config component class
+        // types file 
+        `include "uart_types.sv"
+
+
+        // items
+            // apb 
+            `include "apb_item_base.sv"
+            `include "apb_item_drv.sv"
+            `include "apb_item_mon.sv"
+        
+
+        // agent_config components
         `include "uart_agent_config.sv"
-        // apb_agent_config component class
-        `include "apb_agent_config.sv"
+            // apb 
+            `include "apb_agent_config.sv"
+
+
+        // drivers 
+        `include "uart_driver.sv"
+            //apb
+            `include "apb_driver.sv"
+
+        // sequencers
+        `include "uart_sequencer.sv"
+            // apb
+            `include "apb_sequencer.sv"
+
+        // sequences
+            // apb
+            `include "apb_simple_sequence.sv"
+
         // agent base class
         `include "uart_agent.sv"
         // apb agent class

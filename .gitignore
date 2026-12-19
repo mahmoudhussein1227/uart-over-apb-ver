@@ -8,6 +8,7 @@
 *.mpf
 *.cr.mti
 *.ini
+*.vstf
 /work/
 /modelsim/
 /vcs/

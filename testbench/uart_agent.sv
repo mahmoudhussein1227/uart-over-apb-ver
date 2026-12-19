@@ -4,6 +4,10 @@
     class uart_agent#(type ITEM_DRV = uvm_sequence_item , type ITEM_MON = uvm_sequence_item , type INTF_TYPE = int) extends uvm_agent;
         // agent_config handle
         uart_agent_config#(INTF_TYPE) agent_config;
+        // driver handle
+        uart_driver#(ITEM_DRV , INTF_TYPE) driver;
+        // sequencer handle
+        uart_sequencer #(ITEM_DRV) sequencer;
         `uvm_component_param_utils(uart_agent#(ITEM_DRV , ITEM_MON , INTF_TYPE))
         function new (string name = "" , uvm_component parent = null);
             super.new(name , parent);
@@ -12,6 +16,11 @@
         virtual function void build_phase(uvm_phase phase);
             super.build_phase(phase);
             agent_config = uart_agent_config#(INTF_TYPE)::type_id::create("agent_config" , this);
+
+            if(agent_config.get_is_active() == UVM_ACTIVE)begin
+                driver = uart_driver#(ITEM_DRV , INTF_TYPE)::type_id::create("driver" , this);
+                sequencer = uart_sequencer #(ITEM_DRV)::type_id::create("sequencer" , this);
+            end
         endfunction
 
         virtual function void connect_phase(uvm_phase phase);
@@ -24,6 +33,11 @@
             end
             else begin
                 `uvm_fatal("ALG_ISSUE" , "the vif can't retrived from the resource_db")
+            end
+
+            if(agent_config.get_is_active() == UVM_ACTIVE)begin
+                driver.agent_config = agent_config;
+                driver.seq_item_port.connect(sequencer.seq_item_export);
             end
 
 
