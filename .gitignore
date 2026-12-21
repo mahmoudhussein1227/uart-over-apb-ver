@@ -5,6 +5,7 @@
 *.jou
 *.pb
 *.wlf
+/wlf*
 *.mpf
 *.cr.mti
 *.ini

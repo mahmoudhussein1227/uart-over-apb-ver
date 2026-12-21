@@ -8,6 +8,8 @@
         // types file 
         `include "uart_types.sv"
 
+        // uart_config_object
+        `include "uart_config_object.sv"
 
         // items
             // apb 
@@ -35,6 +37,7 @@
         // sequences
             // apb
             `include "apb_simple_sequence.sv"
+            `include "uart_config_sequence.sv"
 
         // agent base class
         `include "uart_agent.sv"

@@ -13,12 +13,20 @@
         endfunction
 
         virtual task run_phase(uvm_phase phase);
-            apb_simple_sequence seq;
-
+            uart_config_sequence seq;
+            uart_config_object config_obj;
             super.run_phase(phase);
             phase.raise_objection(this);
-            seq = apb_simple_sequence::type_id::create("apb_simple_sequence");
+
+            // configuration thread
+            config_obj = uart_config_object::type_id::create("config_obj");
+            if (!config_obj.randomize() with { baud_rate == 9600; }) begin
+                `uvm_fatal("TEST_ISSUE", "Failed to randomize uart_config_object")
+            end
+            seq = uart_config_sequence::type_id::create("uart_config_sequence");
+            seq.config_obj = config_obj;
             seq.start(env.apb_agent.sequencer);
+            
             phase.drop_objection(this);
         endtask
     endclass

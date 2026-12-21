@@ -6,7 +6,7 @@ module testbench;
     import test_pkg::*;
     logic pclk = 1'b0;
 
-    apb_if apb_vif (
+    apb_if apb_intf (
         .pclk(pclk)
     );
 
@@ -18,7 +18,7 @@ module testbench;
         uvm_resource_db#(virtual apb_if)::set(
             "ANY::*",
             "apb_vif",
-            apb_vif
+            apb_intf
         );
 
         run_test();
