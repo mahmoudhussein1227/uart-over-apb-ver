@@ -2,12 +2,12 @@
     `define BAUD_CONFIG_REG_SV
 
     class baud_config_reg extends uvm_reg;
-        // fields
+        // fields 
         rand uvm_reg_field BAUD_RATE;
 
         `uvm_object_utils(baud_config_reg)
         function new(string name = "");
-            super.new(.name(name) ,
+            super.new(.name(name) , 
                       .n_bits(32),
                       .has_coverage(UVM_NO_COVERAGE));
         endfunction
