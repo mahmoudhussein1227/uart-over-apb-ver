@@ -16,6 +16,7 @@
             uart_config_sequence seq;
             uart_config_object config_obj;
             uart_tx_simple_sequence tx_seq;
+            uart_rx_simple_sequence rx_seq;
             super.run_phase(phase);
             phase.raise_objection(this);
 
@@ -37,6 +38,10 @@
             seq = uart_config_sequence::type_id::create("uart_config_sequence");
             seq.config_obj = config_obj;
             seq.start(env.apb_agent.sequencer);
+
+            // rx thread
+            rx_seq = uart_rx_simple_sequence::type_id::create("uart_rx_simple_sequence");
+            rx_seq.start(env.rx_agent.sequencer);
 
 
            // #100;

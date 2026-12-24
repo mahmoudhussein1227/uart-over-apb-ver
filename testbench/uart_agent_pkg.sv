@@ -23,6 +23,8 @@
             // uart_core
             `include "uart_tx_item_base.sv"
             `include "uart_tx_item_drv.sv"
+            `include "uart_rx_item_base.sv"
+            `include "uart_rx_item_drv.sv"
 
         // agent_config components
         `include "uart_agent_config.sv"
@@ -30,6 +32,7 @@
             `include "apb_agent_config.sv"
             // uart core
             `include "uart_tx_agent_config.sv"
+            `include "uart_rx_agent_config.sv"
 
 
         // drivers 
@@ -38,6 +41,8 @@
             `include "apb_driver.sv"
             // uart_tx driver
             `include "uart_tx_driver.sv"
+            // uart_rx driver
+            `include "uart_rx_driver.sv"
 
         // sequencers
         `include "uart_sequencer.sv"
@@ -45,6 +50,8 @@
             `include "apb_sequencer.sv"
             // uart tx
             `include "uart_tx_sequencer.sv"
+            // uart rx
+            `include "uart_rx_sequencer.sv"
 
         // sequences
             // apb
@@ -52,6 +59,8 @@
             `include "uart_config_sequence.sv"
             // uart tx
             `include "uart_tx_simple_sequence.sv"
+            // uart rx
+            `include "uart_rx_simple_sequence.sv"
 
         // agent base class
         `include "uart_agent.sv"
@@ -59,6 +68,8 @@
         `include "uart_apb_agent.sv"
         // uart tx agent class
         `include "uart_tx_agent.sv"
+        // uart rx agent class
+        `include "uart_rx_agent.sv"
     endpackage
 
 `endif
