@@ -1,12 +1,14 @@
 `ifndef UART_DRIVER_SV
     `define UART_DRIVER_SV
-    
+
     class uart_driver#(type ITEM_DRV = uvm_sequence_item , type INTF_TYPE = int) extends uvm_driver#(.REQ(ITEM_DRV));
         // drive_transaction process handle
         protected process process_drive_transactions;
         // agent_config handle
         uart_agent_config#(INTF_TYPE) agent_config;
-
+        // reg_block handle
+        uart_reg_block reg_block;
+        
         `uvm_component_param_utils(uart_driver#(ITEM_DRV , INTF_TYPE))
         function new(string name = "" , uvm_component parent = null);
             super.new(name , parent);

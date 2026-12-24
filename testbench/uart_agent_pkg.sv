@@ -3,8 +3,12 @@
 
     `include "uvm_macros.svh"
     `include "apb_if.sv"
+    `include "uart_tx_if.sv"
+    `include "uart_rx_if.sv"
+    `include "uart_reg_pkg.sv"
     package uart_agent_pkg;
         import uvm_pkg::*;
+        import uart_reg_pkg::*;
         // types file 
         `include "uart_types.sv"
 
@@ -16,33 +20,45 @@
             `include "apb_item_base.sv"
             `include "apb_item_drv.sv"
             `include "apb_item_mon.sv"
-        
+            // uart_core
+            `include "uart_tx_item_base.sv"
+            `include "uart_tx_item_drv.sv"
 
         // agent_config components
         `include "uart_agent_config.sv"
             // apb 
             `include "apb_agent_config.sv"
+            // uart core
+            `include "uart_tx_agent_config.sv"
 
 
         // drivers 
         `include "uart_driver.sv"
             //apb
             `include "apb_driver.sv"
+            // uart_tx driver
+            `include "uart_tx_driver.sv"
 
         // sequencers
         `include "uart_sequencer.sv"
             // apb
             `include "apb_sequencer.sv"
+            // uart tx
+            `include "uart_tx_sequencer.sv"
 
         // sequences
             // apb
             `include "apb_simple_sequence.sv"
             `include "uart_config_sequence.sv"
+            // uart tx
+            `include "uart_tx_simple_sequence.sv"
 
         // agent base class
         `include "uart_agent.sv"
         // apb agent class
         `include "uart_apb_agent.sv"
+        // uart tx agent class
+        `include "uart_tx_agent.sv"
     endpackage
 
 `endif

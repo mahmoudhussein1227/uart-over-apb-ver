@@ -15,9 +15,20 @@
         virtual task run_phase(uvm_phase phase);
             uart_config_sequence seq;
             uart_config_object config_obj;
+            uart_tx_simple_sequence tx_seq;
             super.run_phase(phase);
             phase.raise_objection(this);
 
+            env.model.reg_block.reset();
+            //#1ns;
+            // slave thread
+            tx_seq = uart_tx_simple_sequence::type_id::create("uart_tx_simple_sequence");
+            fork
+                begin
+                    tx_seq.start(env.tx_agent.sequencer);
+                end
+            join_none
+            //#1ns;
             // configuration thread
             config_obj = uart_config_object::type_id::create("config_obj");
             if (!config_obj.randomize() with { baud_rate == 9600; }) begin
@@ -26,7 +37,9 @@
             seq = uart_config_sequence::type_id::create("uart_config_sequence");
             seq.config_obj = config_obj;
             seq.start(env.apb_agent.sequencer);
-            
+
+
+           // #100;
             phase.drop_objection(this);
         endtask
     endclass
