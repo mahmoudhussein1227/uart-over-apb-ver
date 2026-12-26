@@ -22,12 +22,14 @@
                                  .size(8),
                                  .lsb_pos(0),
                                  .access("WO"),
-                                 .volatile(1),
+                                 .volatile(0),
                                  .reset(0),
                                  .has_reset(0),
                                  .is_rand(1),
                                  .individually_accessible(1));
 
+                                 
+                                    
             DATA_LANE_1 = uvm_reg_field::type_id::create(.name("DATA_LANE_1"),
                                                         .parent(null),
                                                         .contxt(get_full_name()));
@@ -35,7 +37,7 @@
                                  .size(8),
                                  .lsb_pos(8),
                                  .access("WO"),
-                                 .volatile(1),
+                                 .volatile(0),
                                  .reset(0),
                                  .has_reset(0),
                                  .is_rand(1),
@@ -48,7 +50,7 @@
                                  .size(8),
                                  .lsb_pos(16),
                                  .access("WO"),
-                                 .volatile(1),
+                                 .volatile(0),
                                  .reset(0),
                                  .has_reset(0),
                                  .is_rand(1),
@@ -61,7 +63,7 @@
                                  .size(8),
                                  .lsb_pos(24),
                                  .access("WO"),
-                                 .volatile(1),
+                                 .volatile(0),
                                  .reset(0),
                                  .has_reset(0),
                                  .is_rand(1),

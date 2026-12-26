@@ -21,6 +21,10 @@
             `uvm_info("DEBUG", $sformatf("frame cycles = %0d", frame_cycles), UVM_LOW)
             `uvm_info("DEBUG", $sformatf("data bits = %0d", item.data_bits.size()), UVM_LOW)
            
+            /////
+
+
+            
         endtask
 
     endclass

@@ -24,6 +24,7 @@
 
         endfunction
 
+
         virtual function void build();
             default_map = create_map(.name("apb_reg_map"),
                                      .base_addr(0),
@@ -33,8 +34,10 @@
 
             BAUD_CONFIG = baud_config_reg::type_id::create(.name("BAUD_CONFIG"),
                                                            .contxt(get_full_name()));
+            
             BAUD_CONFIG.configure(.blk_parent(this));
             BAUD_CONFIG.build();
+
             default_map.add_reg(.rg(BAUD_CONFIG), .offset('h00), .rights("RW"));
 
             FRAME_CONFIG = frame_config_reg::type_id::create(.name("FRAME_CONFIG"),

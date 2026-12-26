@@ -9,6 +9,7 @@
             uart_agent_config#(virtual apb_if)::type_id::set_inst_override(apb_agent_config::get_type() ,"agent_config" , this);
             uart_driver#(apb_item_drv , virtual apb_if)::type_id::set_inst_override(apb_driver::get_type() ,"driver" , this);
             uart_sequencer #(apb_item_drv)::type_id::set_inst_override(apb_sequencer::get_type() ,"sequencer" , this);
+            
         endfunction
     endclass
 

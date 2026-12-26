@@ -14,8 +14,8 @@
                 reg_block = uart_reg_block::type_id::create("uart_reg_block");
                 reg_block.build();
                 reg_block.lock_model();
-
             end
+
         endfunction
 
     endclass
