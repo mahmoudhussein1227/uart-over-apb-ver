@@ -1,0 +1,12 @@
+rtl/APB_UART_pkg.sv
+rtl/reset_sync.sv
+rtl/FF_sync.sv
+rtl/cdc_cfg_sync.sv
+rtl/ASYNC_FIFO.sv
+rtl/uart_baud_gen.sv
+rtl/uart_transmitter.sv
+rtl/uart_receiver.sv
+rtl/uart_irq.sv
+rtl/uart_reg_file.sv
+rtl/apb_slave.sv
+rtl/apb_uart_top.sv

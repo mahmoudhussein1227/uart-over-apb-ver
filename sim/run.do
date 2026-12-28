@@ -14,6 +14,8 @@ if {![file exists work]} {
 }
 vmap work work
 
+vlog -sv -timescale "1ns/1ns" "+incdir+$proj_dir/rtl" -f "$proj_dir/rtl/files.list"
+
 vlog -sv -timescale "1ns/1ns" "+incdir+$proj_dir/testbench" "+incdir+$proj_dir/testbench/base_agent_pkg" "+incdir+$proj_dir/testbench/apb_agent_pkg" "+incdir+$proj_dir/testbench/tx_agent_pkg" "+incdir+$proj_dir/testbench/rx_agent_pkg" "+incdir+$proj_dir/testbench/reg_pkg" "$proj_dir/testbench/testbench.sv"
 
 vsim -gui -voptargs="+acc" -onfinish stop work.testbench +UVM_TESTNAME=uart_test_base

@@ -11,7 +11,28 @@
 # 
 #        Unable to replace existing ini file (modelsim.ini).  File can not be renamed.
 # QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
-# Start time: 19:55:08 on Dec 26,2026
+# Start time: 15:19:56 on Dec 28,2026
+# vlog -sv -timescale 1ns/1ns "+incdir+D:/digital verification/uart_over_apb_ver/rtl" -f D:/digital verification/uart_over_apb_ver/rtl/files.list 
+# -- Compiling package APB_UART_pkg
+# -- Compiling module reset_sync
+# -- Compiling module FF_sync
+# -- Compiling module cdc_cfg_sync
+# -- Importing package APB_UART_pkg
+# -- Compiling module ASYNC_FIFO
+# -- Compiling module uart_baud_gen
+# -- Compiling module uart_transmitter
+# -- Compiling module uart_receiver
+# -- Compiling module uart_irq
+# -- Compiling module uart_reg_file
+# -- Compiling module apb_slave
+# -- Compiling module apb_uart_top
+# 
+# Top level modules:
+# 	apb_uart_top
+# End time: 15:19:56 on Dec 28,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+# Start time: 15:19:56 on Dec 28,2026
 # vlog -sv -timescale 1ns/1ns "+incdir+D:/digital verification/uart_over_apb_ver/testbench" "+incdir+D:/digital verification/uart_over_apb_ver/testbench/base_agent_pkg" "+incdir+D:/digital verification/uart_over_apb_ver/testbench/apb_agent_pkg" "+incdir+D:/digital verification/uart_over_apb_ver/testbench/tx_agent_pkg" "+incdir+D:/digital verification/uart_over_apb_ver/testbench/rx_agent_pkg" "+incdir+D:/digital verification/uart_over_apb_ver/testbench/reg_pkg" D:/digital verification/uart_over_apb_ver/testbench/testbench.sv 
 # ** Note: (vlog-2286) D:/digital verification/uart_over_apb_ver/testbench/test_pkg.sv(4): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
 # -- Compiling interface apb_if
@@ -36,10 +57,10 @@
 # 
 # Top level modules:
 # 	testbench
-# End time: 19:55:08 on Dec 26,2026, Elapsed time: 0:00:00
+# End time: 15:19:57 on Dec 28,2026, Elapsed time: 0:00:01
 # Errors: 0, Warnings: 0
 # vsim -gui -voptargs=""+acc"" -onfinish stop work.testbench "+UVM_TESTNAME=uart_test_base" 
-# Start time: 19:55:08 on Dec 26,2026
+# Start time: 15:19:57 on Dec 28,2026
 # ** Note: (vsim-3813) Design is being optimized due to module recompilation...
 # //  Questa Sim-64
 # //  Version 2021.1 win64 Jan 19 2021
@@ -75,9 +96,9 @@
 # Loading C:/questasim64_2021.1/uvm-1.1d\win64\uvm_dpi.dll
 # ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
 #           File in use by: mahmoud  Hostname: DESKTOP-LJ63LR9  ProcessID: 33052
-#           Attempting to use alternate WLF file "./wlftjybg1x".
+#           Attempting to use alternate WLF file "./wlfttm9k9h".
 # ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
-#           Using alternate file: ./wlftjybg1x
+#           Using alternate file: ./wlfttm9k9h
 # ----------------------------------------------------------------
 # UVM-1.1d
 # (C) 2007-2013 Mentor Graphics Corporation
@@ -133,5 +154,5 @@
 # Stopped at C:/questasim64_2021.1/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh line 430
 # 
 # <EOF>
-# End time: 19:55:25 on Dec 26,2026, Elapsed time: 0:00:17
+# End time: 15:20:20 on Dec 28,2026, Elapsed time: 0:00:23
 # Errors: 0, Warnings: 2
