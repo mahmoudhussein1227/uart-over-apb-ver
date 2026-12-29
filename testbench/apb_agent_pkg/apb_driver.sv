@@ -11,7 +11,7 @@
         virtual task drive_transaction(apb_item_drv item);
             vif = agent_config.get_vif();
             `uvm_info("DEBUG" , $sformatf("apb_driver::drive_transaction -> item = %0s" , item.convert2string()) , UVM_LOW)
-            /*
+            
             // wait pre_drv_delay cycles
             for(int i = 0 ; i < item.pre_drv_delay ; i++)begin
                 @(posedge vif.pclk);
@@ -46,7 +46,7 @@
             for (int i=0; i<item.post_drv_delay; i++) begin
                 @(posedge vif.pclk);
             end
-            */
+            
         endtask
 
     endclass

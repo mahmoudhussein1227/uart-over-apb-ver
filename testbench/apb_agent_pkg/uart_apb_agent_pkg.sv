@@ -14,9 +14,12 @@
         `include "apb_agent_config.sv"
         `include "apb_driver.sv"
         `include "apb_sequencer.sv"
+        `include "apb_monitor.sv"
         `include "apb_simple_sequence.sv"
         `include "uart_config_sequence.sv"
         `include "uart_apb_agent.sv"
+
+        `include "apb_adapter.sv"
     endpackage
 
 `endif

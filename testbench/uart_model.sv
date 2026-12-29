@@ -16,6 +16,9 @@
                 reg_block.lock_model();
             end
 
+            reg_block.default_map.set_check_on_read(1);
+            reg_block.default_map.set_auto_predict(0);
+
         endfunction
 
     endclass

@@ -15,6 +15,7 @@
         import uart_rx_agent_pkg::*;
         import uart_reg_pkg::*;
         `include "uart_model.sv"
+        `include "uart_reg_predictor.sv"
         `include "uart_env.sv"
 
     endpackage

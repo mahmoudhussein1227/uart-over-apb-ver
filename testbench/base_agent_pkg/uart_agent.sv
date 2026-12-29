@@ -8,6 +8,9 @@
         uart_driver#(ITEM_DRV , INTF_TYPE) driver;
         // sequencer handle
         uart_sequencer #(ITEM_DRV) sequencer;
+        // monitor handle
+        uart_monitor#(ITEM_MON , INTF_TYPE) monitor;
+
         `uvm_component_param_utils(uart_agent#(ITEM_DRV , ITEM_MON , INTF_TYPE))
         function new (string name = "" , uvm_component parent = null);
             super.new(name , parent);
@@ -21,6 +24,7 @@
                 driver = uart_driver#(ITEM_DRV , INTF_TYPE)::type_id::create("driver" , this);
                 sequencer = uart_sequencer #(ITEM_DRV)::type_id::create("sequencer" , this);
             end
+            monitor = uart_monitor#(ITEM_MON , INTF_TYPE)::type_id::create("monitor" , this);
         endfunction
 
         virtual function void connect_phase(uvm_phase phase);
@@ -39,6 +43,7 @@
                 driver.agent_config = agent_config;
                 driver.seq_item_port.connect(sequencer.seq_item_export);
             end
+            monitor.agent_config = agent_config;
 
 
         endfunction

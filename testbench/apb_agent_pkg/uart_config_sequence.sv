@@ -8,6 +8,9 @@
         // apb_item_drv handle
         apb_item_drv item;
 
+        // direction
+        apb_access_dir_e dir;
+
 
         `uvm_object_utils(uart_config_sequence)
         function new(string name = "");
@@ -23,7 +26,7 @@
                         if (!item.randomize() with {
                             addr == i;
                             data == config_obj.baud_rate;
-                            dir == APB_WRITE;
+                            dir == local::dir;
                             strobe == 4'b0011;
                         }) begin
                             `uvm_fatal("ALG_ISSUE", "can't randomize the apb_item_drv")
@@ -33,7 +36,7 @@
                         if (!item.randomize() with {
                             addr == i;
                             data == config_obj.data_bits;
-                            dir == APB_WRITE;
+                            dir == local::dir;
                             strobe == 4'b0001;
                         }) begin
                             `uvm_fatal("ALG_ISSUE", "can't randomize the apb_item_drv")
@@ -43,7 +46,7 @@
                         if (!item.randomize() with {
                             addr == i;
                             data == config_obj.parity;
-                            dir == APB_WRITE;
+                            dir == local::dir;
                             strobe == 4'b0001;
                         }) begin
                             `uvm_fatal("ALG_ISSUE", "can't randomize the apb_item_drv")
@@ -53,7 +56,7 @@
                         if (!item.randomize() with {
                             addr == i;
                             data == config_obj.stop_bits;
-                            dir == APB_WRITE;
+                            dir == local::dir;
                             strobe == 4'b0001;
                         }) begin
                             `uvm_fatal("ALG_ISSUE", "can't randomize the apb_item_drv")
