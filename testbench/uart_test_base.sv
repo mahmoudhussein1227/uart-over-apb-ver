@@ -24,7 +24,7 @@
             phase.raise_objection(this);
 
             env.model.reg_block.reset();
-            # 200;
+            # 20;
             
             //#1ns;
             // slave thread
@@ -47,21 +47,23 @@
             seq.dir = APB_WRITE;
             seq.start(env.apb_agent.sequencer);
 
+            #100;
+
             // rx thread
             /*
             rx_seq = uart_rx_simple_sequence::type_id::create("uart_rx_simple_sequence");
             rx_seq.start(env.rx_agent.sequencer);
             */
             
-            env.model.reg_block.BAUD_CONFIG.read(status , data);
+            //env.model.reg_block.BAUD_CONFIG.read(status , data);
             /*
             seq.dir = APB_READ;
             seq.start(env.apb_agent.sequencer);
             */
-            
+            env.model.reg_block.TRANS_DATA.write(status , 32'hA5A5A5A5);
 
 
-            #10;
+        
             phase.drop_objection(this);
         endtask
     endclass

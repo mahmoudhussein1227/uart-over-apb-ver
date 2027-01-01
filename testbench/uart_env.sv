@@ -20,7 +20,7 @@
         virtual function void build_phase(uvm_phase phase);
             super.build_phase(phase);
             apb_agent = uart_apb_agent::type_id::create("apb_agent" , this);
-            //tx_agent  = uart_tx_agent::type_id::create("tx_agent" , this);
+            tx_agent  = uart_tx_agent::type_id::create("tx_agent" , this);
             //rx_agent  = uart_rx_agent::type_id::create("rx_agent" , this);
             model = uart_model::type_id::create("model" , this);
             predictor = uart_reg_predictor::type_id::create("predictor" , this);
@@ -32,7 +32,9 @@
             super.connect_phase(phase);
             adapter = apb_adapter::type_id::create("adapter" , this);
             apb_agent.driver.reg_block = model.reg_block;
-            //tx_agent.driver.reg_block  = model.reg_block;
+            tx_agent.driver.reg_block  = model.reg_block;
+            tx_agent.monitor.reg_block = model.reg_block;
+            tx_agent.monitor.output_port.connect(model.port_in_tx_mon);
             //rx_agent.driver.reg_block  = model.reg_block;
             /*
             begin

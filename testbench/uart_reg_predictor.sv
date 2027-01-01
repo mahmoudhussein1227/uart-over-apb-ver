@@ -14,6 +14,7 @@
             legal_baud[5] = 57600;
             legal_baud[6] = 115200;
             legal_baud[7] = 128000;
+
         endfunction
 
         virtual function uvm_status_e get_exp_response(uvm_reg_bus_op op);

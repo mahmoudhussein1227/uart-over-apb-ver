@@ -54,6 +54,7 @@ module testbench;
         repeat (4) @(posedge pclk);
         apb_presetn = 1'b1;
         uart_core_rst_n = 1'b1;
+        
     end
 
     initial begin

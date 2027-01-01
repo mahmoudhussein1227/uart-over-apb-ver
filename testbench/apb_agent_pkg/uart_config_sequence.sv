@@ -35,7 +35,7 @@
                     4:begin
                         if (!item.randomize() with {
                             addr == i;
-                            data == config_obj.data_bits;
+                            data == 8;
                             dir == local::dir;
                             strobe == 4'b0001;
                         }) begin

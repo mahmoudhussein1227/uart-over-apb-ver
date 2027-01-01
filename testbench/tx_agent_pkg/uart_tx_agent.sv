@@ -1,7 +1,7 @@
 `ifndef UART_TX_AGENT_SV
     `define UART_TX_AGENT_SV
 
-    class uart_tx_agent extends uart_agent#(.INTF_TYPE(virtual uart_tx_if) , .ITEM_DRV(uart_tx_item_drv));
+    class uart_tx_agent extends uart_agent#(.INTF_TYPE(virtual uart_tx_if) , .ITEM_DRV(uart_tx_item_drv) , .ITEM_MON(uart_tx_item_mon));
 
         `uvm_component_utils(uart_tx_agent)
 
@@ -20,6 +20,11 @@
             uart_sequencer #(uart_tx_item_drv)::type_id::set_inst_override(
                 uart_tx_sequencer::get_type(),
                 "sequencer",
+                this
+            );
+            uart_monitor#(uart_tx_item_mon, virtual uart_tx_if)::type_id::set_inst_override(
+                uart_tx_monitor::get_type(),
+                "monitor",
                 this
             );
         endfunction

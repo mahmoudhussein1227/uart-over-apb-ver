@@ -10,6 +10,7 @@
         uart_agent_config#(INTF_TYPE) agent_config;
         // analysis port for the monitor
         uvm_analysis_port#(ITEM_MON) output_port;
+        uart_reg_block reg_block;
 
         `uvm_component_param_utils(uart_monitor#(ITEM_MON, INTF_TYPE))
         function new(string name = "" , uvm_component parent = null);
@@ -36,7 +37,7 @@
 
         virtual task run_phase(uvm_phase phase);
             forever begin
-                collect_transactions();
+                collect_transactions();    
             end
             
         endtask

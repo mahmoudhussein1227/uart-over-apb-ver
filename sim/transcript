@@ -11,7 +11,7 @@
 # 
 #        Unable to replace existing ini file (modelsim.ini).  File can not be renamed.
 # QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
-# Start time: 20:01:36 on Dec 28,2026
+# Start time: 22:38:37 on Dec 31,2026
 # vlog -sv -timescale 1ns/1ns "+incdir+D:/digital verification/uart_over_apb_ver/rtl" -f D:/digital verification/uart_over_apb_ver/rtl/files.list 
 # -- Compiling package APB_UART_pkg
 # -- Compiling module reset_sync
@@ -29,10 +29,10 @@
 # 
 # Top level modules:
 # 	apb_uart_top
-# End time: 20:01:36 on Dec 28,2026, Elapsed time: 0:00:00
+# End time: 22:38:37 on Dec 31,2026, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
-# Start time: 20:01:36 on Dec 28,2026
+# Start time: 22:38:37 on Dec 31,2026
 # vlog -sv -timescale 1ns/1ns "+incdir+D:/digital verification/uart_over_apb_ver/testbench" "+incdir+D:/digital verification/uart_over_apb_ver/testbench/base_agent_pkg" "+incdir+D:/digital verification/uart_over_apb_ver/testbench/apb_agent_pkg" "+incdir+D:/digital verification/uart_over_apb_ver/testbench/tx_agent_pkg" "+incdir+D:/digital verification/uart_over_apb_ver/testbench/rx_agent_pkg" "+incdir+D:/digital verification/uart_over_apb_ver/testbench/reg_pkg" D:/digital verification/uart_over_apb_ver/testbench/testbench.sv 
 # ** Note: (vlog-2286) D:/digital verification/uart_over_apb_ver/testbench/test_pkg.sv(4): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
 # -- Compiling interface apb_if
@@ -57,16 +57,11 @@
 # 
 # Top level modules:
 # 	testbench
-# End time: 20:01:36 on Dec 28,2026, Elapsed time: 0:00:00
+# End time: 22:38:38 on Dec 31,2026, Elapsed time: 0:00:01
 # Errors: 0, Warnings: 0
 # vsim -gui -voptargs=""+acc"" -onfinish stop work.testbench "+UVM_TESTNAME=uart_test_base" 
-# Start time: 20:01:37 on Dec 28,2026
-# ** Note: (vsim-3812) Design is being optimized...
-# ** Warning: D:/digital verification/uart_over_apb_ver/testbench/apb_agent_pkg/apb_adapter.sv(21): (vopt-2250) Function "reg2bus" has no return value assignment.
-# ** Note: (vopt-143) Recognized 1 FSM in module "uart_receiver(fast)".
-# ** Note: (vopt-143) Recognized 1 FSM in module "uart_transmitter(fast)".
-# ** Note: (vopt-143) Recognized 1 FSM in module "apb_slave(fast)".
-# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Start time: 22:38:38 on Dec 31,2026
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
 # //  Questa Sim-64
 # //  Version 2021.1 win64 Jan 19 2021
 # //
@@ -117,9 +112,9 @@
 # Loading C:/questasim64_2021.1/uvm-1.1d\win64\uvm_dpi.dll
 # ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
 #           File in use by: mahmoud  Hostname: DESKTOP-LJ63LR9  ProcessID: 33052
-#           Attempting to use alternate WLF file "./wlftnv2a7v".
+#           Attempting to use alternate WLF file "./wlftj56i41".
 # ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
-#           Using alternate file: ./wlftnv2a7v
+#           Using alternate file: ./wlftj56i41
 # ----------------------------------------------------------------
 # UVM-1.1d
 # (C) 2007-2013 Mentor Graphics Corporation
@@ -144,5 +139,80 @@
 # UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
 # UVM_INFO @ 0: reporter [RNTST] Running test uart_test_base...
 # UVM_INFO D:/digital verification/uart_over_apb_ver/testbench/apb_agent_pkg/apb_agent_config.sv(15) @ 0: uvm_test_top.uart_env.apb_agent.agent_config [DEBUG] apb vif is set successfully !
-# UVM_INFO D:/digital verification/uart_over_apb_ver/testbench/rx_agent_pkg/uart_rx_agent_config.sv(16) @ 0: uvm_test_top.uart_env.rx_agent.agent_config [DEBUG] uart_rx vif is set successfully !
 # UVM_INFO D:/digital verification/uart_over_apb_ver/testbench/tx_agent_pkg/uart_tx_agent_config.sv(15) @ 0: uvm_test_top.uart_env.tx_agent.agent_config [DEBUG] uart_tx vif is set successfully !
+# UVM_INFO D:/digital verification/uart_over_apb_ver/testbench/apb_agent_pkg/apb_driver.sv(13) @ 20000: uvm_test_top.uart_env.apb_agent.driver [DEBUG] apb_driver::drive_transaction -> item = addr=0x0 data=0x2580 dir=APB_WRITE strobe=0x3 pprot=0x0 pre_drv_delay=4 post_drv_delay=0
+# UVM_INFO D:/digital verification/uart_over_apb_ver/testbench/apb_agent_pkg/apb_monitor.sv(39) @ 600000: uvm_test_top.uart_env.apb_agent.monitor [DEBUG] apb_monitor::collect_transaction -> item = addr=0x0 data=0x2580 dir=APB_WRITE strobe=0x3 pprot=0x0 prev_item_delay=5 response=APB_OK length=3
+# UVM_INFO D:/digital verification/uart_over_apb_ver/testbench/uart_reg_predictor.sv(60) @ 600000: uvm_test_top.uart_env.predictor [REG_PREDICTOR] the transaction is legal
+# UVM_INFO D:/digital verification/uart_over_apb_ver/testbench/apb_agent_pkg/apb_driver.sv(13) @ 600000: uvm_test_top.uart_env.apb_agent.driver [DEBUG] apb_driver::drive_transaction -> item = addr=0x4 data=0x7 dir=APB_WRITE strobe=0x1 pprot=0x0 pre_drv_delay=3 post_drv_delay=0
+# UVM_INFO D:/digital verification/uart_over_apb_ver/testbench/apb_agent_pkg/apb_monitor.sv(39) @ 1000000: uvm_test_top.uart_env.apb_agent.monitor [DEBUG] apb_monitor::collect_transaction -> item = addr=0x4 data=0x7 dir=APB_WRITE strobe=0x1 pprot=0x0 prev_item_delay=4 response=APB_OK length=1
+# UVM_INFO D:/digital verification/uart_over_apb_ver/testbench/uart_reg_predictor.sv(60) @ 1000000: uvm_test_top.uart_env.predictor [REG_PREDICTOR] the transaction is legal
+# UVM_INFO D:/digital verification/uart_over_apb_ver/testbench/apb_agent_pkg/apb_driver.sv(13) @ 1000000: uvm_test_top.uart_env.apb_agent.driver [DEBUG] apb_driver::drive_transaction -> item = addr=0x8 data=0x3 dir=APB_WRITE strobe=0x1 pprot=0x0 pre_drv_delay=5 post_drv_delay=4
+# UVM_INFO D:/digital verification/uart_over_apb_ver/testbench/apb_agent_pkg/apb_monitor.sv(39) @ 1560000: uvm_test_top.uart_env.apb_agent.monitor [DEBUG] apb_monitor::collect_transaction -> item = addr=0x8 data=0x3 dir=APB_WRITE strobe=0x1 pprot=0x0 prev_item_delay=6 response=APB_OK length=1
+# UVM_INFO D:/digital verification/uart_over_apb_ver/testbench/uart_reg_predictor.sv(60) @ 1560000: uvm_test_top.uart_env.predictor [REG_PREDICTOR] the transaction is legal
+# UVM_INFO D:/digital verification/uart_over_apb_ver/testbench/apb_agent_pkg/apb_driver.sv(13) @ 1880000: uvm_test_top.uart_env.apb_agent.driver [DEBUG] apb_driver::drive_transaction -> item = addr=0xc data=0x1 dir=APB_WRITE strobe=0x1 pprot=0x0 pre_drv_delay=3 post_drv_delay=1
+# UVM_INFO D:/digital verification/uart_over_apb_ver/testbench/apb_agent_pkg/apb_monitor.sv(39) @ 2280000: uvm_test_top.uart_env.apb_agent.monitor [DEBUG] apb_monitor::collect_transaction -> item = addr=0xc data=0x1 dir=APB_WRITE strobe=0x1 pprot=0x0 prev_item_delay=8 response=APB_OK length=1
+# UVM_INFO D:/digital verification/uart_over_apb_ver/testbench/uart_reg_predictor.sv(60) @ 2280000: uvm_test_top.uart_env.predictor [REG_PREDICTOR] the transaction is legal
+# UVM_INFO D:/digital verification/uart_over_apb_ver/testbench/apb_agent_pkg/apb_driver.sv(13) @ 2460000: uvm_test_top.uart_env.apb_agent.driver [DEBUG] apb_driver::drive_transaction -> item = addr=0x10 data=0xa5a5a5a5 dir=APB_WRITE strobe=0xf pprot=0xx pre_drv_delay=2 post_drv_delay=4
+# UVM_INFO D:/digital verification/uart_over_apb_ver/testbench/apb_agent_pkg/apb_monitor.sv(39) @ 2760000: uvm_test_top.uart_env.apb_agent.monitor [DEBUG] apb_monitor::collect_transaction -> item = addr=0x10 data=0xa5a5a5a5 dir=APB_WRITE strobe=0xf pprot=0xx prev_item_delay=5 response=APB_OK length=1
+# UVM_INFO D:/digital verification/uart_over_apb_ver/testbench/uart_reg_predictor.sv(60) @ 2760000: uvm_test_top.uart_env.predictor [REG_PREDICTOR] the transaction is legal
+# UVM_INFO D:/digital verification/uart_over_apb_ver/testbench/tx_agent_pkg/uart_tx_monitor.sv(39) @ 256350000: uvm_test_top.uart_env.tx_agent.monitor [DEBUG] capture
+# UVM_INFO D:/digital verification/uart_over_apb_ver/testbench/tx_agent_pkg/uart_tx_monitor.sv(39) @ 360510000: uvm_test_top.uart_env.tx_agent.monitor [DEBUG] capture
+# UVM_INFO D:/digital verification/uart_over_apb_ver/testbench/tx_agent_pkg/uart_tx_monitor.sv(39) @ 464670000: uvm_test_top.uart_env.tx_agent.monitor [DEBUG] capture
+# UVM_INFO D:/digital verification/uart_over_apb_ver/testbench/tx_agent_pkg/uart_tx_monitor.sv(39) @ 568830000: uvm_test_top.uart_env.tx_agent.monitor [DEBUG] capture
+# UVM_INFO D:/digital verification/uart_over_apb_ver/testbench/tx_agent_pkg/uart_tx_monitor.sv(39) @ 672990000: uvm_test_top.uart_env.tx_agent.monitor [DEBUG] capture
+# UVM_INFO D:/digital verification/uart_over_apb_ver/testbench/tx_agent_pkg/uart_tx_monitor.sv(39) @ 777150000: uvm_test_top.uart_env.tx_agent.monitor [DEBUG] capture
+# UVM_INFO D:/digital verification/uart_over_apb_ver/testbench/tx_agent_pkg/uart_tx_monitor.sv(39) @ 881310000: uvm_test_top.uart_env.tx_agent.monitor [DEBUG] capture
+# UVM_INFO D:/digital verification/uart_over_apb_ver/testbench/tx_agent_pkg/uart_tx_monitor.sv(39) @ 985470000: uvm_test_top.uart_env.tx_agent.monitor [DEBUG] capture
+# UVM_INFO D:/digital verification/uart_over_apb_ver/testbench/tx_agent_pkg/uart_tx_monitor.sv(51) @ 1141710000: uvm_test_top.uart_env.tx_agent.monitor [DEBUG] tx_frame_monitored -> , tx_frame: 0xa5
+# UVM_INFO D:/digital verification/uart_over_apb_ver/testbench/uart_model.sv(41) @ 1141710000: uvm_test_top.uart_env.model [UART_MODEL] popped item -> , tx_frame: 0xa5
+# UVM_INFO D:/digital verification/uart_over_apb_ver/testbench/tx_agent_pkg/uart_tx_monitor.sv(39) @ 1402190000: uvm_test_top.uart_env.tx_agent.monitor [DEBUG] capture
+# UVM_INFO D:/digital verification/uart_over_apb_ver/testbench/tx_agent_pkg/uart_tx_monitor.sv(39) @ 1506350000: uvm_test_top.uart_env.tx_agent.monitor [DEBUG] capture
+# UVM_INFO D:/digital verification/uart_over_apb_ver/testbench/tx_agent_pkg/uart_tx_monitor.sv(39) @ 1610510000: uvm_test_top.uart_env.tx_agent.monitor [DEBUG] capture
+# UVM_INFO D:/digital verification/uart_over_apb_ver/testbench/tx_agent_pkg/uart_tx_monitor.sv(39) @ 1714670000: uvm_test_top.uart_env.tx_agent.monitor [DEBUG] capture
+# UVM_INFO D:/digital verification/uart_over_apb_ver/testbench/tx_agent_pkg/uart_tx_monitor.sv(39) @ 1818830000: uvm_test_top.uart_env.tx_agent.monitor [DEBUG] capture
+# UVM_INFO D:/digital verification/uart_over_apb_ver/testbench/tx_agent_pkg/uart_tx_monitor.sv(39) @ 1922990000: uvm_test_top.uart_env.tx_agent.monitor [DEBUG] capture
+# UVM_INFO D:/digital verification/uart_over_apb_ver/testbench/tx_agent_pkg/uart_tx_monitor.sv(39) @ 2027150000: uvm_test_top.uart_env.tx_agent.monitor [DEBUG] capture
+# UVM_INFO D:/digital verification/uart_over_apb_ver/testbench/tx_agent_pkg/uart_tx_monitor.sv(51) @ 2287550000: uvm_test_top.uart_env.tx_agent.monitor [DEBUG] tx_frame_monitored -> , tx_frame: 0x4b
+# UVM_INFO D:/digital verification/uart_over_apb_ver/testbench/uart_model.sv(41) @ 2287550000: uvm_test_top.uart_env.model [UART_MODEL] popped item -> , tx_frame: 0x4b
+# UVM_INFO D:/digital verification/uart_over_apb_ver/testbench/tx_agent_pkg/uart_tx_monitor.sv(39) @ 2548010000: uvm_test_top.uart_env.tx_agent.monitor [DEBUG] capture
+# UVM_INFO D:/digital verification/uart_over_apb_ver/testbench/tx_agent_pkg/uart_tx_monitor.sv(39) @ 2652170000: uvm_test_top.uart_env.tx_agent.monitor [DEBUG] capture
+# UVM_INFO D:/digital verification/uart_over_apb_ver/testbench/tx_agent_pkg/uart_tx_monitor.sv(39) @ 2756330000: uvm_test_top.uart_env.tx_agent.monitor [DEBUG] capture
+# UVM_INFO D:/digital verification/uart_over_apb_ver/testbench/tx_agent_pkg/uart_tx_monitor.sv(39) @ 2860490000: uvm_test_top.uart_env.tx_agent.monitor [DEBUG] capture
+# UVM_INFO D:/digital verification/uart_over_apb_ver/testbench/tx_agent_pkg/uart_tx_monitor.sv(39) @ 2964650000: uvm_test_top.uart_env.tx_agent.monitor [DEBUG] capture
+# UVM_INFO D:/digital verification/uart_over_apb_ver/testbench/tx_agent_pkg/uart_tx_monitor.sv(39) @ 3068810000: uvm_test_top.uart_env.tx_agent.monitor [DEBUG] capture
+# UVM_INFO D:/digital verification/uart_over_apb_ver/testbench/tx_agent_pkg/uart_tx_monitor.sv(39) @ 3172970000: uvm_test_top.uart_env.tx_agent.monitor [DEBUG] capture
+# UVM_INFO D:/digital verification/uart_over_apb_ver/testbench/tx_agent_pkg/uart_tx_monitor.sv(51) @ 3433370000: uvm_test_top.uart_env.tx_agent.monitor [DEBUG] tx_frame_monitored -> , tx_frame: 0x16
+# UVM_INFO D:/digital verification/uart_over_apb_ver/testbench/uart_model.sv(41) @ 3433370000: uvm_test_top.uart_env.model [UART_MODEL] popped item -> , tx_frame: 0x16
+# UVM_INFO D:/digital verification/uart_over_apb_ver/testbench/tx_agent_pkg/uart_tx_monitor.sv(39) @ 3693830000: uvm_test_top.uart_env.tx_agent.monitor [DEBUG] capture
+# UVM_INFO D:/digital verification/uart_over_apb_ver/testbench/tx_agent_pkg/uart_tx_monitor.sv(39) @ 3797990000: uvm_test_top.uart_env.tx_agent.monitor [DEBUG] capture
+# UVM_INFO D:/digital verification/uart_over_apb_ver/testbench/tx_agent_pkg/uart_tx_monitor.sv(39) @ 3902150000: uvm_test_top.uart_env.tx_agent.monitor [DEBUG] capture
+# UVM_INFO D:/digital verification/uart_over_apb_ver/testbench/tx_agent_pkg/uart_tx_monitor.sv(39) @ 4006310000: uvm_test_top.uart_env.tx_agent.monitor [DEBUG] capture
+# UVM_INFO D:/digital verification/uart_over_apb_ver/testbench/tx_agent_pkg/uart_tx_monitor.sv(39) @ 4110470000: uvm_test_top.uart_env.tx_agent.monitor [DEBUG] capture
+# UVM_INFO D:/digital verification/uart_over_apb_ver/testbench/tx_agent_pkg/uart_tx_monitor.sv(39) @ 4214630000: uvm_test_top.uart_env.tx_agent.monitor [DEBUG] capture
+# UVM_INFO D:/digital verification/uart_over_apb_ver/testbench/tx_agent_pkg/uart_tx_monitor.sv(39) @ 4318790000: uvm_test_top.uart_env.tx_agent.monitor [DEBUG] capture
+# UVM_INFO D:/digital verification/uart_over_apb_ver/testbench/tx_agent_pkg/uart_tx_monitor.sv(51) @ 4579190000: uvm_test_top.uart_env.tx_agent.monitor [DEBUG] tx_frame_monitored -> , tx_frame: 0x2d
+# UVM_INFO D:/digital verification/uart_over_apb_ver/testbench/uart_model.sv(41) @ 4579190000: uvm_test_top.uart_env.model [UART_MODEL] popped item -> , tx_frame: 0x2d
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 4579190000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :   58
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [DEBUG]    45
+# [Questa UVM]     2
+# [REG_PREDICTOR]     5
+# [RNTST]     1
+# [TEST_DONE]     1
+# [UART_MODEL]     4
+# ** Note: $finish    : C:/questasim64_2021.1/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 4579190 ns  Iteration: 58  Instance: /testbench
+# Break in Task uvm_pkg/uvm_root::run_test at C:/questasim64_2021.1/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh line 430
+# Stopped at C:/questasim64_2021.1/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh line 430
+# 
+# <EOF>
+# End time: 22:38:58 on Dec 31,2026, Elapsed time: 0:00:20
+# Errors: 0, Warnings: 2
